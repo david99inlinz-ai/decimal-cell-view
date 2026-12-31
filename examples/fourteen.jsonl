@@ -1,0 +1,14 @@
+{"id":"T1","encoding":"numeric_hex","data":"30","observed":null}
+{"id":"T2","encoding":"numeric_hex","data":"302e303030","observed":null}
+{"id":"T3","encoding":"numeric_hex","data":"31323334352e363730","observed":null}
+{"id":"T4","encoding":"numeric_hex","data":"32302e3030","observed":null}
+{"id":"T5","encoding":"numeric_hex","data":"2d302e303033","observed":null}
+{"id":"T6","encoding":"numeric_hex","data":"2d2e30303730","observed":null}
+{"id":"T7","encoding":"numeric_hex","data":"2b3432","observed":null}
+{"id":"T8","encoding":"numeric_hex","data":"3132333435363738393031323334353637383930313233343536373839302e30313030","observed":null}
+{"id":"B1","encoding":"numeric_hex","data":"0003000100000003000109291a2c","observed":"12345.670"}
+{"id":"B2","encoding":"numeric_hex","data":"00010000000000020014","observed":"20.00"}
+{"id":"B3","encoding":"numeric_hex","data":"0001ffff40000003001e","observed":"-0.003"}
+{"id":"B4","encoding":"numeric_hex","data":"0000000000000003","observed":"0.000"}
+{"id":"B5","encoding":"numeric_hex","data":"0009000700000004000c0d801ed204d2162e23340d801ed20064","observed":"123456789012345678901234567890.0100"}
+{"id":"N1","encoding":"null","observed":null}
